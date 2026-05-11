@@ -1,0 +1,140 @@
+@use "../1-main/mixin.scss" as *;
+@use "../1-main/variables.scss" as *;
+.blog {
+  padding: 32px 0;
+  &.big {
+    padding: 96px 0;
+  }
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    &-title {
+      margin-bottom: 32px;
+    }
+    &-main {
+      width: calc(67% - 8px);
+      .igniteItem {
+        &__text {
+          max-width: 730px;
+        }
+      }
+    }
+    &-col {
+      width: calc(33% - 8px);
+      .igniteItem {
+        &__text {
+          max-width: 326px;
+        }
+      }
+    }
+    .igniteItem {
+      width: 100%;
+      margin: 0 0 16px 0;
+      &:last-child {
+        margin: 0;
+      }
+      &__image {
+        padding-bottom: 75%;
+        min-height: unset;
+      }
+    }
+  }
+}
+.post {
+  padding: 96px 0 56px;
+  &__inner {
+    max-width: 594px;
+    margin: 0 auto;
+    &-content {
+      margin-bottom: 80px;
+      &:last-child {
+        margin: 0;
+      }
+    }
+    h2 {
+      margin-bottom: 32px;
+    }
+    p {
+      color: $white3;
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .blog {
+    &.big {
+      padding: 64px 0;
+    }
+    &__inner {
+      flex-direction: column;
+      &-main {
+        width: 100%;
+        max-width: unset;
+        margin-bottom: 16px;
+        .igniteItem {
+          &__image {
+            min-height: 580px;
+          }
+        }
+      }
+      &-col {
+        width: 100%;
+        max-width: unset;
+        display: flex;
+        justify-content: space-between;
+        .igniteItem {
+          width: calc(50% - 8px);
+          margin: 0;
+        }
+      }
+    }
+  }
+  .post {
+    &__inner {
+      &-content {
+        margin-bottom: 64px;
+      }
+    }
+  }
+}
+// 650px
+@include sm-md-extra {
+  .blog {
+    &__inner {
+      &.mobRem {
+        display: none;
+      }
+      &-col {
+        flex-direction: column;
+        .igniteItem {
+          width: 100%;
+          margin: 0 0 16px 0;
+          &__image {
+            padding-bottom: 103%;
+            min-height: 350px;
+          }
+          &__text {
+            max-width: unset;
+          }
+        }
+      }
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .blog {
+    padding: 24px 0 48px;
+    &.big {
+      padding: 48px 0;
+    }
+    &__inner {
+      &-title {
+        margin-bottom: 48px;
+      }
+    }
+  }
+  .post {
+    padding: 96px 0 100px;
+  }
+}

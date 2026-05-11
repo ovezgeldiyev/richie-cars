@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/main.css" />
+    <title>Global Homepage</title>
+  </head>
+
+  <body>
+    <!-- header start
+    =========================================== -->
+    <header class="header" id="header">
+      <div class="auto__container">
+        <div class="header__inner">
+          <div class="header__inner-logo">
+            <img src="./images/logo.svg" alt="" />
+          </div>
+          <nav class="nav" id="menu">
+            <div class="nav__inner">
+              <ul class="nav__inner-links">
+                <li>
+                  <a href="#models" class="links"> Cars </a>
+                </li>
+                <li>
+                  <a href="#feature" class="links"> Everything You Get </a>
+                </li>
+                <li>
+                  <a href="#ignite" class="links"> About Us </a>
+                </li>
+              </ul>
+              <div class="nav__inner-buttons">
+                <a href="#" class="button primary"> Manage Booking </a>
+              </div>
+            </div>
+          </nav>
+          <div class="burger" id="menuBtn">
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- header end
+    =========================================== -->
+    <main class="main">
+      <!-- intro start
+    =========================================== -->
+      <section class="intro">
+        <div class="intro__bg">
+          <img src="./images/hero/bg.png" alt="" />
+        </div>
+        <div class="auto__container">
+          <div class="intro__inner">
+            <div class="intro__inner-title">
+              <h1>Find Your Dream Car in Moments</h1>
+            </div>
+            <div class="introRent">
+              <div class="introRent__row">
+                <div class="introRent__item-wrapper">
+                  <div class="introRent__item big">
+                    <div class="introRent__item-icon">
+                      <svg>
+                        <use xlink:href="#locationIcon"></use>
+                      </svg>
+                    </div>
+                    <p>Search airport, station or postcode</p>
+                    <div class="introRent__drop">
+                      <label class="introRent__check">
+                        <div class="check">
+                          <input type="checkbox" checked />
+                          <span> </span>
+                        </div>
+                        <p>Use same collection address</p>
+                      </label>
+                      <ul class="introRent__list">
+                        <li>
+                          <span>
+                            <svg>
+                              <use xlink:href="#planeIcon"></use>
+                            </svg>
+                          </span>
+                          <p>Location Name</p>
+                        </li>
+                        <li>
+                          <span>
+                            <svg>
+                              <use xlink:href="#planeIcon"></use>
+                            </svg>
+                          </span>
+                          <p>Location Name</p>
+                        </li>
+                        <li>
+                          <span>
+                            <svg>
+                              <use xlink:href="#planeIcon"></use>
+                            </svg>
+                          </span>
+                          <p>Location Name</p>
+                        </li>
+                        <li>
+                          <span>
+                            <svg>
+                              <use xlink:href="#planeIcon"></use>
+                            </svg>
+                          </span>
+                          <p>Location Name</p>
+                        </li>
+                        <li>
+                          <span>
+                            <svg>
+                              <use xlink:href="#planeIcon"></use>
+                            </svg>
+                          </span>
+                          <p>Location Name</p>
+                        </li>
+                        <li>
+                          <span>
+                            <svg>
+                              <use xlink:href="#planeIcon"></use>
+                            </svg>
+                          </span>
+                          <p>Location Name</p>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="introRent__item sm">
+                    <div class="introRent__item-icon">
+                      <svg>
+                        <use xlink:href="#locationIcon"></use>
+                      </svg>
+                    </div>
+                    <p>Collection location</p>
+                    <div class="introRent__drop">
+                      <ul class="introRent__list">
+                        <li>
+                          <span>
+                            <svg>
+                              <use xlink:href="#planeIcon"></use>
+                            </svg>
+                          </span>
+                          <p>Location Name</p>
+                        </li>
+                        <li>
+                          <span>
+                            <svg>
+                              <use xlink:href="#planeIcon"></use>
+                            </svg>
+                          </span>
+                          <p>Location Name</p>
+                        </li>
+                        <li>
+                          <span>
+                            <svg>
+                              <use xlink:href="#planeIcon"></use>
+                            </svg>
+                          </span>
+                          <p>Location Name</p>
+                        </li>
+                        <li>
+                          <span>
+                            <svg>
+                              <use xlink:href="#planeIcon"></use>
+                            </svg>
+                          </span>
+                          <p>Location Name</p>
+                        </li>
+                        <li>
+                          <span>
+                            <svg>
+                              <use xlink:href="#planeIcon"></use>
+                            </svg>
+                          </span>
+                          <p>Location Name</p>
+                        </li>
+                        <li>
+                          <span>
+                            <svg>
+                              <use xlink:href="#planeIcon"></use>
+                            </svg>
+                          </span>
+                          <p>Location Name</p>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="introRent__item-wrapper">
+                  <div class="introRent__item">
+                    <div class="introRent__item-icon">
+                      <svg>
+                        <use xlink:href="#arrowDown"></use>
+                      </svg>
+                    </div>
+                    <input id="checkin" placeholder="Delivery date" />
+                  </div>
+                  <div class="introRent__item">
+                    <div class="introRent__item-icon">
+                      <svg>
+                        <use xlink:href="#arrowUp"></use>
+                      </svg>
+                    </div>
+                    <input id="checkout" placeholder="Collection date" />
+                  </div>
+                </div>
+              </div>
+              <button type="button" class="introRent__search">
+                <svg>
+                  <use xlink:href="#searchIcon"></use>
+                </svg>
+              </button>
+            </div>
+            <div class="intro__inner-row">
+              <div class="introItem">
+                <div class="introItem__inner">
+                  <h3>Seamless booking</h3>
+                  <p>
+                    Pick your car, add extras, upload your licence. No counters,
+                    no lines. Book straight from your device
+                  </p>
+                </div>
+              </div>
+              <div class="introItem">
+                <div class="introItem__inner">
+                  <h3>No surprises</h3>
+                  <p>
+                    Get the exact car you booked, cleaned and ready with journey
+                    essentials included, no added fees
+                  </p>
+                </div>
+              </div>
+              <div class="introItem">
+                <div class="introItem__inner">
+                  <h3>Delivered and collected for you</h3>
+                  <p>
+                    We deliver and collect at your door. Once we drop off your
+                    vehicle, you just get in and go.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- intro end
+    =========================================== -->
+      <!-- feature start
+    =========================================== -->
+      <div class="anchor" id="feature"></div>
+      <section class="feature">
+        <div class="auto__container">
+          <div class="feature__inner">
+            <div class="feature__inner-content">
+              <h2>Everything You Get</h2>
+              <p class="med">
+                Every ride comes ready with comfort, tech, and travel extras
+              </p>
+            </div>
+            <div class="feature__inner-items">
+              <div class="feature__inner-item">
+                <img src="./images/icons/features/fi_3198343.svg" alt="icon" />
+                Unlimited mileage
+              </div>
+              <div class="feature__inner-item">
+                <img src="./images/icons/features/fi_6049359.svg" alt="icon" />
+                Bike racks
+              </div>
+              <div class="feature__inner-item">
+                <img src="./images/icons/features/fi_9354789.svg" alt="icon" />
+                Free delivery & collection
+              </div>
+              <div class="feature__inner-item">
+                <img src="./images/icons/features/fi_160139.svg" alt="icon" />
+                Apple CarPlay
+              </div>
+              <div class="feature__inner-item">
+                <img src="./images/icons/features/fi_2956777.svg" alt="icon" />
+                Additional drivers
+              </div>
+              <div class="feature__inner-item">
+                <img src="./images/icons/features/fi_5102957.svg" alt="icon" />
+                Leather interior
+              </div>
+              <div class="feature__inner-item">
+                <img src="./images/icons/features/fi_2896733.svg" alt="icon" />
+                Fully comprehensive insurance
+              </div>
+              <div class="feature__inner-item">
+                <img src="./images/icons/features/fi_10414146.svg" alt="icon" />
+                Park assist
+              </div>
+              <div class="feature__inner-item">
+                <img src="./images/icons/features/fi_12327759.svg" alt="icon" />
+                European travel cover
+              </div>
+              <div class="feature__inner-item">
+                <img src="./images/icons/features/fi_1004519.svg" alt="icon" />
+                Panoramic sunroof
+              </div>
+              <div class="feature__inner-item">
+                <img src="./images/icons/features/fi_5034842.svg" alt="icon" />
+                Child seats
+              </div>
+              <div class="feature__inner-item">
+                <img src="./images/icons/features/fi_4398532.svg" alt="icon" />
+                Sat nav
+              </div>
+              <div class="feature__inner-item">
+                <img src="./images/icons/features/fi_1076877.svg" alt="icon" />
+                Pet partition
+              </div>
+              <div class="feature__inner-item">
+                <img src="./images/icons/features/fi_1436390.svg" alt="icon" />
+                Phone charger
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- feature end
+    =========================================== -->
+      <!-- models start
+    =========================================== -->
+      <div class="anchor" id="models"></div>
+      <section class="models">
+        <div class="auto__container">
+          <div class="models__inner">
+            <div class="models__inner-title">
+              <h2>The Right Car, Every Time</h2>
+            </div>
+            <div class="models__inner-slider">
+              <div class="models__item">
+                <div class="models__item-inner">
+                  <div class="models__item-image">
+                    <img src="./images/cars/1.png" alt="car" />
+                  </div>
+                  <div class="models__item-content">
+                    <h4>Brand</h4>
+                    <h2>Model</h2>
+                    <div class="models__item-foot">
+                      <p>5 seats</p>
+                      <span> • </span>
+                      <p>Electric</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="models__item">
+                <div class="models__item-inner">
+                  <div class="models__item-image">
+                    <img src="./images/cars/2.png" alt="car" />
+                  </div>
+                  <div class="models__item-content">
+                    <h4>Brand</h4>
+                    <h2>Model</h2>
+                    <div class="models__item-foot">
+                      <p>5 seats</p>
+                      <span> • </span>
+                      <p>Electric</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="models__item">
+                <div class="models__item-inner">
+                  <div class="models__item-image">
+                    <img src="./images/cars/3.png" alt="car" />
+                  </div>
+                  <div class="models__item-content">
+                    <h4>Brand</h4>
+                    <h2>Model</h2>
+                    <div class="models__item-foot">
+                      <p>5 seats</p>
+                      <span> • </span>
+                      <p>Electric</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="models__item">
+                <div class="models__item-inner">
+                  <div class="models__item-image">
+                    <img src="./images/cars/4.png" alt="car" />
+                  </div>
+                  <div class="models__item-content">
+                    <h4>Brand</h4>
+                    <h2>Model</h2>
+                    <div class="models__item-foot">
+                      <p>5 seats</p>
+                      <span> • </span>
+                      <p>Electric</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="models__item">
+                <div class="models__item-inner">
+                  <div class="models__item-image">
+                    <img src="./images/cars/5.png" alt="car" />
+                  </div>
+                  <div class="models__item-content">
+                    <h4>Brand</h4>
+                    <h2>Model</h2>
+                    <div class="models__item-foot">
+                      <p>5 seats</p>
+                      <span> • </span>
+                      <p>Electric</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="models__inner-btn">
+              <a href="#" class="button primary"> View All Cars </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- models end
+    =========================================== -->
+      <!-- trusted start
+    =========================================== -->
+      <section class="trusted">
+        <div class="auto__container">
+          <div class="trusted__inner">
+            <div class="trusted__inner-title">
+              <h2>Trusted by Drivers Like You</h2>
+            </div>
+            <div class="trusted__inner-slider">
+              <div class="trusted__item">
+                <div class="trusted__item-inner">
+                  <div class="trusted__item-content">
+                    <p class="big">
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Proin fermentum orci leo, eget vestibulum risus aliquam
+                      vel. Cras eget dui a metus sodales lacinia ac a turpis.
+                    </p>
+                    <div class="trusted__item-foot">
+                      <p class="big">
+                        <strong>John</strong>
+                      </p>
+                      <p>2 months ago</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="trusted__item">
+                <div class="trusted__item-inner">
+                  <div class="trusted__item-content">
+                    <p class="big">
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Proin fermentum orci leo, eget vestibulum risus aliquam
+                      vel. Cras eget dui a metus sodales lacinia ac a turpis.
+                    </p>
+                    <div class="trusted__item-foot">
+                      <p class="big">
+                        <strong>John</strong>
+                      </p>
+                      <p>2 months ago</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="trusted__item">
+                <div class="trusted__item-inner">
+                  <div class="trusted__item-content">
+                    <p class="big">
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Proin fermentum orci leo, eget vestibulum risus aliquam
+                      vel. Cras eget dui a metus sodales lacinia ac a turpis.
+                    </p>
+                    <div class="trusted__item-foot">
+                      <p class="big">
+                        <strong>John</strong>
+                      </p>
+                      <p>2 months ago</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="trusted__item">
+                <div class="trusted__item-inner">
+                  <div class="trusted__item-content">
+                    <p class="big">
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Proin fermentum orci leo, eget vestibulum risus aliquam
+                      vel. Cras eget dui a metus sodales lacinia ac a turpis.
+                    </p>
+                    <div class="trusted__item-foot">
+                      <p class="big">
+                        <strong>John</strong>
+                      </p>
+                      <p>2 months ago</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- models end
+    =========================================== -->
+      <!-- ignite start
+    =========================================== -->
+      <div class="anchor" id="ignite"></div>
+      <section class="ignite">
+        <div class="auto__container">
+          <div class="ignite__inner">
+            <div class="ignite__inner-title">
+              <h2>Ignite Your Enthusiasm</h2>
+            </div>
+            <div class="ignite__inner-slider">
+              <div class="ignite__item">
+                <div class="ignite__item-inner">
+                  <div class="ignite__item-image">
+                    <img src="./images/cars/5.png" alt="car" />
+                  </div>
+                  <div class="ignite__item-content">
+                    <div class="ignite__item-content-text">
+                      <p class="xl">
+                        Lorem ipsum dolor sit amet consectetur adipiscing
+                      </p>
+                      <p>2 days ago</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="ignite__item">
+                <div class="ignite__item-inner">
+                  <div class="ignite__item-image">
+                    <img src="./images/cars/5.png" alt="car" />
+                  </div>
+                  <div class="ignite__item-content">
+                    <div class="ignite__item-content-text">
+                      <p class="xl">
+                        Lorem ipsum dolor sit amet consectetur adipiscing
+                      </p>
+                      <p>2 days ago</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="ignite__item">
+                <div class="ignite__item-inner">
+                  <div class="ignite__item-image">
+                    <img src="./images/cars/5.png" alt="car" />
+                  </div>
+                  <div class="ignite__item-content">
+                    <div class="ignite__item-content-text">
+                      <p class="xl">
+                        Lorem ipsum dolor sit amet consectetur adipiscing
+                      </p>
+                      <p>2 days ago</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="ignite__inner-more">
+              <a href="#"> View All News </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ignite end
+    =========================================== -->
+    </main>
+    <!-- footer start
+    =========================================== -->
+    <footer class="footer">
+      <div class="auto__container">
+        <div class="footer__inner">
+          <div class="footer__inner-content">
+            <form action="#" class="footer__inner-form">
+              <h3>Indulge in the Extraordinary</h3>
+              <p>
+                Be the first to explore our latest arrivals, exclusive offers,
+                and curated road trip inspirations.
+              </p>
+              <div class="input">
+                <input type="text" placeholder="Email address" />
+              </div>
+              <div class="footer__inner-form-btn">
+                <button type="button" class="button primary">Subscribe</button>
+              </div>
+            </form>
+            <div class="footer__inner-copy">
+              <p class="sm">© 2025. All Rights Reserved.</p>
+            </div>
+          </div>
+          <div class="footer__inner-group">
+            <div class="footer__inner-group-item">
+              <div class="footer__inner-group-links">
+                <h3>Quick Links</h3>
+                <a href="#">Cars</a>
+                <a href="#">Manage Booking</a>
+                <a href="#">Everything You Get</a>
+                <a href="#">About Us</a>
+              </div>
+              <div class="footer__inner-group-links">
+                <h3>Support & Legal</h3>
+                <a href="#">FAQs </a>
+                <a href="#">Contact us</a>
+                <a href="#">Privacy policy </a>
+                <a href="#">Terms & conditions</a>
+              </div>
+            </div>
+            <div class="footer__inner-group-foot">
+              <p class="sm">© 2025. All Rights Reserved.</p>
+              <div class="footer__inner-group-logo">
+                <img src="./images/logo-long.svg" alt="logo" />
+              </div>
+              <div class="footer__inner-group-social">
+                <a href="#">
+                  <img src="./images/icons/facebook.svg" alt="icon" />
+                </a>
+                <a href="#">
+                  <img src="./images/icons/instagram.svg" alt="icon" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- footer end
+    =========================================== -->
+    <!-- Sprites
+    =========================================== -->
+
+    <svg style="display: none">
+      <symbol id="locationIcon" viewBox="0 0 20 21" fill="none">
+        <path
+          d="M10.0014 10.3877C10.416 10.3877 10.7704 10.24 11.0648 9.94477C11.3592 9.64949 11.5064 9.29456 11.5064 8.87998C11.5064 8.4654 11.3588 8.11088 11.0635 7.81644C10.7682 7.52213 10.4132 7.37498 9.9985 7.37498C9.58392 7.37498 9.22948 7.52262 8.93517 7.8179C8.64073 8.11317 8.4935 8.46817 8.4935 8.8829C8.4935 9.29748 8.64114 9.65192 8.93642 9.94623C9.2317 10.2405 9.5867 10.3877 10.0014 10.3877ZM9.99996 16.7612C11.6302 15.3018 12.8778 13.9019 13.7427 12.5616C14.6075 11.2214 15.04 10.0475 15.04 9.03998C15.04 7.52081 14.5573 6.27192 13.592 5.29331C12.6268 4.3147 11.4294 3.8254 9.99996 3.8254C8.57052 3.8254 7.37316 4.3147 6.40788 5.29331C5.4426 6.27192 4.95996 7.52081 4.95996 9.03998C4.95996 10.0475 5.39239 11.2214 6.25725 12.5616C7.12211 13.9019 8.36968 15.3018 9.99996 16.7612ZM9.99996 18.4246C7.90274 16.6073 6.3301 14.9162 5.28204 13.351C4.23399 11.7857 3.70996 10.3487 3.70996 9.03998C3.70996 7.11692 4.33197 5.56005 5.576 4.36935C6.82017 3.17866 8.29482 2.58331 9.99996 2.58331C11.7051 2.58331 13.1798 3.17866 14.4239 4.36935C15.6679 5.56005 16.29 7.11692 16.29 9.03998C16.29 10.3487 15.7659 11.7857 14.7179 13.351C13.6698 14.9162 12.0972 16.6073 9.99996 18.4246Z"
+          fill="white"
+        />
+      </symbol>
+      <symbol id="planeIcon" viewBox="0 0 20 21" fill="none">
+        <path
+          d="M8.29483 17.6554L6.39275 14.0946L2.82379 12.1844L4.01442 11.0065L6.96317 11.5112L9.2965 9.17792L2.86858 6.4375L4.32213 4.96646L12.1346 6.32688L14.7261 3.7275C15.0028 3.45083 15.3438 3.3125 15.7492 3.3125C16.1546 3.3125 16.4957 3.45083 16.7725 3.7275C17.0492 4.00431 17.1875 4.34326 17.1875 4.74437C17.1875 5.14562 17.0492 5.48458 16.7725 5.76125L14.1603 8.36542L15.5209 16.165L14.0544 17.6315L11.3094 11.2035L8.97608 13.5369L9.48567 16.4648L8.29483 17.6554Z"
+          fill="white"
+        />
+      </symbol>
+      <symbol id="arrowDown" viewBox="0 0 21 21" fill="none">
+        <path
+          d="M5.08325 15.9167V8H6.33325V13.7885L15.8718 4.25L16.7499 5.12813L7.21138 14.6667H12.9999V15.9167H5.08325Z"
+          fill="white"
+        />
+      </symbol>
+      <symbol id="arrowUp" viewBox="0 0 21 21" fill="none">
+        <path
+          d="M5.37812 16.75L4.5 15.8719L14.0385 6.33331H8.25V5.08331H16.1667V13H14.9167V7.21144L5.37812 16.75Z"
+          fill="white"
+        />
+      </symbol>
+      <symbol id="searchIcon" viewBox="0 0 33 33" fill="none">
+        <path
+          d="M26.5562 27.936L18.1819 19.5613C17.5152 20.1118 16.7486 20.5426 15.8819 20.8537C15.0152 21.1648 14.1187 21.3203 13.1922 21.3203C10.9134 21.3203 8.98469 20.5313 7.40624 18.9533C5.8278 17.3753 5.03857 15.4471 5.03857 13.1687C5.03857 10.8904 5.82757 8.96156 7.40557 7.382C8.98357 5.80267 10.9118 5.013 13.1902 5.013C15.4685 5.013 17.3974 5.80222 18.9769 7.38067C20.5562 8.95911 21.3459 10.8878 21.3459 13.1667C21.3459 14.1189 21.1861 15.0283 20.8666 15.895C20.5468 16.7617 20.1202 17.5154 19.5869 18.1563L27.9612 26.5307L26.5562 27.936ZM13.1922 19.3207C14.9102 19.3207 16.3654 18.7244 17.5576 17.532C18.75 16.3398 19.3462 14.8847 19.3462 13.1667C19.3462 11.4487 18.75 9.99356 17.5576 8.80133C16.3654 7.60889 14.9102 7.01267 13.1922 7.01267C11.4742 7.01267 10.0191 7.60889 8.82691 8.80133C7.63446 9.99356 7.03824 11.4487 7.03824 13.1667C7.03824 14.8847 7.63446 16.3398 8.82691 17.532C10.0191 18.7244 11.4742 19.3207 13.1922 19.3207Z"
+          fill="white"
+        />
+      </symbol>
+    </svg>
+    <!-- js
+    =========================================== -->
+    <script src="./js/jquery.js"></script>
+    <script src="./js/moment.js"></script>
+    <script src="./js/datepicker.js"></script>
+    <script src="./js/slick.min.js"></script>
+    <script src="./js/main.js"></script>
+<script>
+  $(document).ready(function() {
+    // Common configuration for both date pickers
+    const datePickerConfig = {
+      singleDatePicker: true,
+      showDropdowns: true,
+      opens: "right",
+      drops: "down",
+      timePicker: true,
+      timePicker24Hour: true,
+      timePickerIncrement: 30,
+      autoApply: true, // Remove the apply/cancel buttons
+      locale: {
+        format: "YYYY-MM-DD HH:mm"
+      },
+      timePickerSeconds: false
+    };
+
+    // Initialize delivery date picker
+    $("#checkin").daterangepicker(
+      datePickerConfig,
+      function(start) {
+        // This function fires immediately when a date is selected
+        $(this).val(start.format('YYYY-MM-DD HH:mm'));
+      }
+    );
+
+    // Initialize collection date picker
+    $("#checkout").daterangepicker(
+      datePickerConfig,
+      function(start) {
+        // This function fires immediately when a date is selected
+        $(this).val(start.format('YYYY-MM-DD HH:mm'));
+      }
+    );
+
+    // Custom styling - removed button-related styling since we're hiding buttons
+    function styleDatepicker() {
+      $(".daterangepicker").each(function() {
+        $(this).addClass("custom-datepicker");
+        $(this).css({
+          "border-radius": "8px",
+          "box-shadow": "0 2px 10px rgba(0,0,0,0.1)",
+          "font-family": "inherit"
+        });
+        
+        // Hide the button container completely
+        $(".drp-buttons", this).hide();
+      });
+    }
+
+    // Apply styling when pickers open
+    $("#checkin, #checkout").on("show.daterangepicker", function() {
+      setTimeout(styleDatepicker, 10);
+    });
+  });
+</script>
+  </body>
+</html>

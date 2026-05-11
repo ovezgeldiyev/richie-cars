@@ -1,0 +1,181 @@
+@use "../1-main/mixin.scss" as *;
+@use "../1-main/variables.scss" as *;
+.choice {
+  padding: 56px 0;
+  &__inner {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    &-title {
+      width: calc(45% - 20px);
+      max-width: 480px;
+    }
+    &-content {
+      width: calc(55% - 20px);
+      max-width: 584px;
+    }
+    h2 {
+      color: $white;
+    }
+  }
+  &Item {
+    margin-bottom: 32px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+
+    &:last-child {
+      margin: 0;
+      padding: 0;
+      border: unset;
+    }
+    h3 {
+      color: $white;
+      margin-bottom: 16px;
+    }
+    p {
+      color: $white3;
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .choice {
+    padding: 48px 0;
+    &__inner {
+      &-title {
+        width: calc(45% - 12px);
+      }
+      &-content {
+        width: calc(55% - 12px);
+      }
+    }
+  }
+}
+// 750px
+@include sm-md {
+  .choice {
+    &__inner {
+      flex-direction: column;
+      &-title {
+        width: 100%;
+        max-width: unset;
+        margin-bottom: 48px;
+      }
+      &-content {
+        width: 100%;
+        max-width: unset;
+      }
+    }
+  }
+}
+.location {
+  position: relative;
+  padding: 56px 0;
+  &__bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    pointer-events: none;
+    &::before {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      content: "";
+      background: linear-gradient(
+          0deg,
+          rgba(0, 0, 0, 0.15),
+          rgba(0, 0, 0, 0.15)
+        ),
+        linear-gradient(
+          270deg,
+          rgba(0, 0, 0, 0) 0%,
+          rgba(0, 0, 0, 0.5) 40.78%,
+          rgba(0, 0, 0, 0.8) 100%
+        );
+    }
+    img {
+      @include fullImage;
+    }
+  }
+  &__inner {
+    &-title {
+      margin-bottom: 64px;
+      p {
+        color: $white3;
+      }
+    }
+    &-row {
+      max-width: 687px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    h2 {
+      margin-bottom: 24px;
+      color: $white;
+    }
+  }
+  &Item {
+    width: calc(50% - 15px);
+    max-width: 312px;
+    display: flex;
+    align-items: center;
+    padding: 16px 0px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    span {
+      width: 28px;
+      height: 28px;
+      display: flex;
+      margin-right: 24px;
+      img {
+        width: 100%;
+      }
+    }
+    h4 {
+      font-weight: 600;
+      flex: 1;
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .location {
+    padding: 48px 0;
+    &__inner {
+      &-title {
+        margin-bottom: 48px;
+      }
+    }
+  }
+}
+// 650px
+@include sm-md-extra {
+  .location {
+    &__bg {
+      &::before {
+        background: linear-gradient(
+          0deg,
+          rgba(0, 0, 0, 0.6),
+          rgba(0, 0, 0, 0.6)
+        );
+      }
+    }
+    &__inner {
+      &-row {
+        flex-direction: column;
+      }
+      h2 {
+        margin-bottom: 16px;
+      }
+    }
+    &Item {
+      width: 100%;
+      max-width: unset;
+    }
+  }
+}

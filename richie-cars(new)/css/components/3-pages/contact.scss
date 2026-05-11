@@ -1,0 +1,147 @@
+@use "../1-main/mixin.scss" as *;
+@use "../1-main/variables.scss" as *;
+.contact {
+  padding: 20px 0 44px;
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    &-content {
+      width: calc(50% - 20px);
+      max-width: 482px;
+    }
+    &-list {
+      display: flex;
+      flex-direction: column;
+    }
+    &-col {
+      display: flex;
+      flex-direction: column;
+    }
+  }
+  &Item {
+    padding-bottom: 24px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    &:last-child {
+      padding: 0;
+      margin: 0;
+      border: unset;
+    }
+    h3 {
+      margin-bottom: 12px;
+    }
+    a {
+      display: flex;
+      align-items: center;
+      &:hover {
+        opacity: 1;
+        color: #dc3545;
+      }
+      span {
+        width: 20px;
+        height: 20px;
+        display: flex;
+        margin-left: 8px;
+        &.start {
+          margin: 0 8px 0 0;
+        }
+        svg {
+          width: 100%;
+          height: 100%;
+        }
+      }
+    }
+  }
+  &Form {
+    width: calc(50% - 20px);
+    max-width: 496px;
+    padding: 48px;
+    background: rgba(255, 255, 255, 0.1);
+    &__col {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 32px;
+    }
+    &__foot {
+      display: flex;
+      justify-content: flex-end;
+    }
+    .input {
+      margin-bottom: 16px;
+      &:last-child {
+        margin: 0;
+      }
+    }
+    h2 {
+      margin-bottom: 32px;
+      color: $white;
+    }
+  }
+  h1 {
+    margin-bottom: 100px;
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .contact {
+    &Form {
+      padding: 32px;
+    }
+    h1 {
+      margin-bottom: 64px;
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .contact {
+    &__inner {
+      &-content {
+        width: calc(44% - 15px);
+      }
+    }
+    &Form {
+      width: calc(56% - 15px);
+    }
+    h1 {
+      margin-bottom: 48px;
+    }
+  }
+}
+// 750px
+@include sm-md {
+  .contact {
+    padding: 24px 0 0;
+    border-bottom: 1px solid #303030;
+    &__inner {
+      flex-direction: column;
+      &-content {
+        width: 100%;
+        max-width: unset;
+        margin-bottom: 48px;
+      }
+      &-list {
+        max-width: 480px;
+      }
+    }
+    &Form {
+      width: calc(100% + 48px);
+      max-width: unset;
+      margin: 0 -24px;
+      padding: 48px 32px;
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .contact {
+    &Form {
+      &__foot {
+        .button {
+          width: 100%;
+        }
+      }
+    }
+  }
+}

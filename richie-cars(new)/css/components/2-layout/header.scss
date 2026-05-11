@@ -1,0 +1,219 @@
+@use "../1-main/mixin.scss" as *;
+@use "../1-main/variables.scss" as *;
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 80;
+  transition: 0.3s ease;
+  border-bottom: 1px solid transparent;
+  &.big {
+    background: rgba(0, 0, 0, 0.2);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(40px);
+    .header {
+      &__inner {
+        height: 122px;
+      }
+    }
+  }
+  &.dark {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+  &.sticky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    animation-name: sticky;
+    animation-duration: 0.4s;
+    box-shadow: 0px 4px 4px 0px #00000021;
+    background-color: $black;
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+  &__inner {
+    padding: 24px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    &-side {
+      display: flex;
+      align-items: center;
+    }
+    &-back {
+      width: 56px;
+      height: 56px;
+      border: 1px solid $white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: $white;
+      margin-right: 32px;
+      svg {
+        width: 50%;
+        height: 50%;
+      }
+    }
+    &-logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 106px;
+      position: relative;
+      z-index: 300;
+      img {
+        width: 100%;
+      }
+    }
+    &-steps {
+      display: flex;
+      align-items: center;
+      span {
+        width: 40px;
+        height: 12px;
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 9999px;
+        display: block;
+        margin-right: 12px;
+        transition: 0.3s ease;
+        &.active {
+          background: $white;
+        }
+        &:last-child {
+          margin: 0;
+        }
+      }
+    }
+    &-tools {
+      display: flex;
+      align-items: center;
+    }
+    &-close {
+      display: block;
+      cursor: pointer;
+      @include transition;
+      position: relative;
+      width: 48px;
+      height: 48px;
+      margin-left: 32px;
+      &:hover {
+        opacity: 0.8;
+      }
+      &::before {
+        top: 50%;
+        width: 70%;
+        height: 2px;
+        background-color: $white;
+        transition: all 0.3s ease;
+        content: "";
+        position: absolute;
+        left: 50%;
+        transform: translate(-50%, -50%) rotate(45deg);
+      }
+      &::after {
+        bottom: 50%;
+        width: 70%;
+        height: 2px;
+        background-color: $white;
+        transition: all 0.3s ease;
+        content: "";
+        position: absolute;
+        left: 50%;
+        transform: translate(-50%, 50%) rotate(-45deg);
+      }
+    }
+    h2 {
+      color: $white;
+    }
+  }
+}
+// 1024px
+@include lg-xlg {
+  .header {
+    &.big {
+      .header {
+        &__inner {
+          height: unset;
+        }
+      }
+    }
+    &__inner {
+      &-back {
+        width: 50px;
+        height: 50px;
+        margin-right: 24px;
+      }
+      &-steps {
+        span {
+          width: 30px;
+          height: 10px;
+          margin-right: 10px;
+        }
+      }
+      &-close {
+        margin-left: 20px;
+        width: 38px;
+        height: 38px;
+      }
+      h2 {
+        font-size: 32px;
+        line-height: 120%;
+      }
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .header {
+    &.big {
+      .header {
+        &__inner {
+          height: 160px;
+          position: relative;
+          align-items: flex-start;
+        }
+      }
+    }
+    &__inner {
+      &-logo {
+        width: 88px;
+      }
+      &-back {
+        width: 40px;
+        height: 40px;
+      }
+      &-steps {
+        span {
+          width: 20px;
+          height: 8px;
+          margin-right: 8px;
+        }
+      }
+      &-tools {
+        .button {
+          position: absolute;
+          bottom: 24px;
+          left: 0;
+          width: 100%;
+        }
+      }
+      &-close {
+        margin: 0;
+        width: 32px;
+        height: 32px;
+      }
+    }
+  }
+}
+@keyframes sticky {
+  0% {
+    top: -60px;
+    opacity: 0;
+  }
+  100% {
+    top: 0;
+    opacity: 1;
+  }
+}

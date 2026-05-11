@@ -1,0 +1,514 @@
+@use "../1-main/mixin.scss" as *;
+@use "../1-main/variables.scss" as *;
+.checkout {
+  padding: 56px 0;
+  position: relative;
+  .auto__container {
+    position: static;
+  }
+  &Step {
+    display: none;
+    &.active {
+      display: block;
+      animation: fadeIn 0.4s;
+    }
+    &__content {
+      width: calc(55% - 30px);
+      max-width: 584px;
+      & > h1,
+      & > h2 {
+        margin-bottom: 48px;
+        color: $white;
+      }
+    }
+    &__foot {
+      display: flex;
+      .button {
+        width: 100%;
+      }
+    }
+    &__details {
+      margin-bottom: 80px;
+      &-row {
+        display: flex;
+        flex-wrap: wrap;
+        margin: 0 -8px;
+      }
+      h2 {
+        margin-bottom: 24px;
+        color: $white;
+      }
+      .input {
+        margin: 8px;
+        width: calc(100% - 16px);
+        &.sm {
+          width: calc(50% - 16px);
+        }
+      }
+    }
+  }
+  .bookingModel {
+    top: 104px;
+    height: calc(100vh - 104px);
+    &.active {
+      top: unset;
+    }
+  }
+}
+.insurance {
+  max-width: 584px;
+  margin: 0 auto;
+  &__title {
+    margin-bottom: 48px;
+    h1,
+    h2 {
+      color: $white;
+      margin-bottom: 24px;
+    }
+    p {
+      color: $white3;
+    }
+  }
+  &__col {
+    margin-bottom: 48px;
+  }
+  &Item {
+    margin-bottom: 24px;
+    display: flex;
+    &:last-child {
+      margin: 0;
+    }
+    &__side {
+      width: 80px;
+      padding: 32px 24px;
+      background: rgba(255, 255, 255, 0.05);
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      span {
+        width: 40px;
+        height: 40px;
+        display: flex;
+        img {
+          width: 100%;
+        }
+      }
+    }
+    &__main {
+      flex: 1;
+    }
+    &__content {
+      padding: 32px 48px;
+      background: rgba(255, 255, 255, 0.1);
+    }
+    &__top {
+      display: flex;
+      justify-content: center;
+      text-align: center;
+      padding: 8px 16px;
+      background: rgba(255, 255, 255, 0.2);
+      p {
+        font-weight: 600;
+      }
+    }
+    &__head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 48px;
+    }
+    ul {
+      li {
+        margin-bottom: 24px;
+        display: flex;
+        align-items: flex-start;
+        &:last-child {
+          margin: 0;
+        }
+        span {
+          width: 20px;
+          height: 20px;
+          display: flex;
+          margin: 3px 8px 3px 0;
+          color: $white;
+          svg {
+            width: 100%;
+            height: 100%;
+          }
+        }
+        p {
+          flex: 1;
+          color: $white3;
+        }
+      }
+    }
+  }
+}
+.extras {
+  display: flex;
+  justify-content: space-between;
+  &__main {
+    width: calc(55% - 20px);
+    max-width: 584px;
+  }
+  &__list {
+    width: calc(45% - 20px);
+    max-width: 480px;
+    h3 {
+      margin-bottom: 32px;
+      color: $white;
+    }
+  }
+  &__title {
+    margin-bottom: 48px;
+    h1,
+    h2 {
+      color: $white;
+      margin-bottom: 24px;
+    }
+    p {
+      color: $white3;
+    }
+  }
+  &__col {
+    margin-bottom: 48px;
+  }
+  &Card {
+    margin-bottom: 24px;
+    display: flex;
+    &.big {
+      .extrasCard {
+        &__side {
+          width: 88px;
+          span {
+            width: 40px;
+            height: 40px;
+          }
+        }
+      }
+    }
+    &:last-child {
+      margin: 0;
+    }
+    &__side {
+      width: 80px;
+      padding: 24px;
+      background: rgba(255, 255, 255, 0.05);
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      span {
+        width: 32px;
+        height: 32px;
+        display: flex;
+        img {
+          width: 100%;
+        }
+      }
+    }
+    &__content {
+      flex: 1;
+      padding: 24px;
+      background: rgba(255, 255, 255, 0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+    &__text {
+      flex: 1;
+    }
+    .toggle {
+      margin-left: 24px;
+    }
+    h4 {
+      margin-bottom: 16px;
+    }
+  }
+  &Item {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 16px 0px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    span {
+      width: 28px;
+      height: 28px;
+      display: flex;
+      margin-right: 24px;
+      img {
+        width: 100%;
+      }
+    }
+    h4 {
+      font-weight: 600;
+      flex: 1;
+    }
+  }
+}
+.agreement {
+  max-width: 584px;
+  margin: 0 auto;
+  &__title {
+    margin-bottom: 32px;
+    h1,
+    h2 {
+      color: $white;
+      margin-bottom: 32px;
+    }
+    p {
+      color: $white3;
+    }
+  }
+  ul {
+    margin-bottom: 48px;
+    li {
+      margin-bottom: 32px;
+      display: flex;
+      align-items: flex-start;
+      &:last-child {
+        margin: 0;
+      }
+      span {
+        width: 20px;
+        height: 20px;
+        display: flex;
+        margin: 3px 8px 3px 0;
+        color: $white;
+        svg {
+          width: 100%;
+          height: 100%;
+        }
+      }
+      p {
+        flex: 1;
+        color: $white3;
+      }
+    }
+  }
+}
+.order {
+  padding: 48px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  margin-bottom: 80px;
+  &__col {
+    padding-bottom: 48px;
+    margin-bottom: 48px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    h3 {
+      margin-bottom: 16px;
+    }
+    p {
+      margin-bottom: 16px;
+      color: $white3;
+      &:last-child {
+        margin: 0;
+      }
+    }
+  }
+  &__insurance {
+    margin-bottom: 48px;
+    &:last-child {
+      margin: 0;
+    }
+    h3 {
+      margin-bottom: 16px;
+    }
+  }
+  &__extras {
+    h3 {
+      margin-bottom: 16px;
+    }
+  }
+  & > h2 {
+    margin-bottom: 48px;
+  }
+}
+.break {
+  padding: 48px;
+  background: rgba(255, 255, 255, 0.1);
+  &Price {
+    margin-bottom: 32px;
+    &__row {
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      p {
+        color: $white3;
+      }
+    }
+    &__total {
+      padding-top: 12px;
+      border-top: 1px solid $white;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+  }
+  &__foot {
+    text-align: center;
+    p {
+      color: $white5;
+      max-width: 266px;
+      margin: 0 auto;
+    }
+  }
+  h2 {
+    margin-bottom: 32px;
+    color: $white;
+  }
+  .input {
+    &__wrapper {
+    margin-bottom: 32px;
+
+    }
+  }
+  .button {
+    margin-bottom: 32px;
+    width: 100%;
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .checkout {
+    &Step {
+      &__content {
+        & > h1,
+        & > h2 {
+          margin-bottom: 32px;
+        }
+      }
+      &__details {
+        margin-bottom: 64px;
+      }
+    }
+  }
+  .order {
+    padding: 32px;
+    margin-bottom: 64px;
+    &__col {
+      padding-bottom: 32px;
+      margin-bottom: 32px;
+    }
+    &__insurance {
+      margin-bottom: 32px;
+    }
+    & > h2 {
+      margin-bottom: 32px;
+    }
+  }
+  .break {
+    padding: 32px;
+  }
+}
+// 1024px
+@include lg-xlg {
+  .checkout {
+    .bookingModel {
+      top: 98px;
+      height: calc(100vh - 98px);
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .checkout {
+    padding: 48px 0;
+    &Step {
+      &__content {
+        width: 100%;
+        max-width: unset;
+      }
+    }
+    .bookingModel {
+      top: unset;
+      height: 600px;
+    }
+  }
+  .extras {
+    flex-direction: column;
+    &__main {
+      width: 100%;
+      max-width: unset;
+      margin-bottom: 64px;
+    }
+    &__list {
+      width: 100%;
+      max-width: unset;
+    }
+  }
+}
+// 750px
+@include sm-md {
+  .insurance {
+    &Item {
+      &__content {
+        padding: 32px;
+      }
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .insurance {
+    &__title {
+      margin-bottom: 32px;
+      h1,
+      h2 {
+        margin-bottom: 16px;
+      }
+    }
+    &__col {
+      margin-bottom: 32px;
+    }
+    &Item {
+      flex-direction: column;
+      margin-bottom: 16px;
+      &__side {
+        width: 100%;
+        height: unset;
+        padding: 24px;
+        justify-content: flex-start;
+      }
+      &__content {
+        padding: 32px 24px;
+      }
+      &__head {
+        margin-bottom: 32px;
+      }
+    }
+  }
+  .extras {
+    &__title {
+      margin-bottom: 32px;
+    }
+    &__col {
+      margin-bottom: 32px;
+    }
+    &Card {
+      flex-direction: column;
+      margin-bottom: 16px;
+      &.big {
+        margin-bottom: 24px;
+      }
+      &__side {
+        width: 100% !important;
+        justify-content: flex-start;
+      }
+    }
+  }
+  .agreement {
+    p {
+      font-size: 16px;
+    }
+  }
+  .order {
+    padding: 24px;
+  }
+  .break {
+    padding: 24px;
+    .input {
+      margin-bottom: 12px;
+    }
+  }
+}

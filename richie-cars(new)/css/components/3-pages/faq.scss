@@ -1,0 +1,176 @@
+@use "../1-main/mixin.scss" as *;
+@use "../1-main/variables.scss" as *;
+.faq {
+  padding: 32px 0 96px;
+  &__inner {
+    &-title {
+      margin-bottom: 64px;
+      max-width: 584px;
+    }
+    h1 {
+      margin-bottom: 32px;
+    }
+  }
+  &Content {
+    margin-bottom: 64px;
+    &:last-child {
+      margin: 0;
+    }
+    &__title {
+      padding: 40px;
+      background: rgba(255, 255, 255, 0.1);
+      margin-bottom: 32px;
+      h3 {
+        font-weight: 600;
+        color: $white;
+      }
+    }
+    &__row {
+      display: flex;
+      justify-content: space-between;
+    }
+    &__col {
+      width: calc(50% - 20px);
+      max-width: 568px;
+    }
+  }
+  &Item {
+    width: 100%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    &.active {
+      .faqItem {
+        &__head {
+          background: rgba(255, 255, 255, 0.1);
+          span {
+            svg {
+              transform: scaleY(-1);
+            }
+          }
+        }
+        &__body {
+          background: rgba(255, 255, 255, 0.1);
+          max-height: 600px;
+          opacity: 1;
+          padding: 0 32px 32px;
+        }
+      }
+    }
+    &__head {
+      padding: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      transition: 0.3s ease;
+      span {
+        width: 24px;
+        height: 24px;
+        display: flex;
+        color: $white3;
+        margin-left: 32px;
+        svg {
+          width: 100%;
+          height: 100%;
+          transition: 0.3s ease;
+        }
+      }
+      h4 {
+        flex: 1;
+        font-weight: 400;
+        line-height: 30px;
+      }
+    }
+    &__body {
+      padding: 0 32px;
+      transition: 0.3s ease;
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      p {
+        color: $white3;
+      }
+    }
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .faq {
+    &Content {
+      &__title {
+        padding: 32px;
+      }
+      &__col {
+        width: calc(50% - 15px);
+      }
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .faq {
+    padding: 32px 0 64px;
+    &__inner {
+      &-title {
+        margin-bottom: 48px;
+      }
+    }
+    &Content {
+      margin-bottom: 48px;
+      &__title {
+        padding: 24px;
+        margin-bottom: 16px;
+      }
+        &__col {
+        width: calc(50% - 12px);
+      }
+    }
+    &Item {
+      &.active {
+        .faqItem {
+          &__body {
+            padding: 0 24px 24px 24px;
+          }
+        }
+      }
+      &__head {
+        padding: 24px;
+        span {
+          width: 20px;
+          height: 20px;
+        }
+        h4 {
+          line-height: 27px;
+        }
+      }
+      &__body {
+        padding: 0 24px;
+      }
+    }
+  }
+}
+// 750px
+@include sm-md {
+  .faq {
+    &Content {
+      &__title {
+        margin: 0;
+        h3 {
+          font-size: 20px;
+        }
+      }
+      &__row {
+        flex-direction: column;
+      }
+      &__col {
+        width: 100%;
+        max-width: unset;
+      }
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .faq {
+    padding: 24px 0 48px;
+  }
+}

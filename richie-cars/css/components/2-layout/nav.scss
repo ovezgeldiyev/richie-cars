@@ -1,0 +1,167 @@
+.nav {
+  &__inner {
+    display: flex;
+    align-items: center;
+    &-links {
+      display: flex;
+      align-items: center;
+      margin-right: 32px;
+      li {
+        list-style: none;
+        margin-right: 32px;
+        &:last-child {
+          margin: 0;
+        }
+        a {
+          font-weight: 500;
+          font-size: 16px;
+          line-height: 150%;
+          color: $white3;
+          &:hover {
+            opacity: 1;
+            color: $white;
+          }
+        }
+      }
+    }
+    &-buttons {
+      display: flex;
+    }
+  }
+}
+.burger {
+  display: none;
+}
+// 1024px
+@mixin nav-lg-xlg {
+  body.active {
+    overflow: hidden;
+  }
+  .nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 200;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+    background: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(40px);
+    &.active {
+      opacity: 1;
+      visibility: visible;
+    }
+    &__inner {
+      flex-direction: column;
+      position: absolute;
+      justify-content: center;
+      align-items: center;
+      box-sizing: border-box;
+      top: 0;
+      right: 0;
+      width: 100%;
+      z-index: 1;
+      padding: 112px 24px 127px 24px;
+      height: 100%;
+      overflow-y: auto;
+      transition: 0.3s ease;
+      &-links {
+        flex-direction: column;
+        width: 100%;
+        max-width: 220px;
+        margin: 0 0 20px 0;
+        li {
+          width: 100%;
+          margin: 0 0 32px 0;
+          &:last-child {
+            a {
+              border: unset;
+            }
+          }
+          a {
+            display: block;
+            width: 100%;
+            font-weight: 500;
+            font-size: 18px;
+            line-height: 150%;
+            padding-bottom: 32px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+            text-align: center;
+          }
+        }
+      }
+      &-buttons {
+        position: absolute;
+        bottom: 24px;
+        left: 24px;
+        width: calc(100% - 48px);
+        .button {
+          width: 100%;
+          font-size: 18px;
+        }
+      }
+    }
+  }
+  .burger {
+    display: block;
+    cursor: pointer;
+    @include transition;
+    position: relative;
+    width: 32px;
+    height: 32px;
+    z-index: 300;
+    &:hover {
+      opacity: 0.8;
+    }
+    &::before {
+      top: 22%;
+      width: 70%;
+      height: 2px;
+      background-color: $white;
+      transition: all 0.3s ease;
+      content: "";
+      position: absolute;
+      left: 50%;
+      @include transformX;
+    }
+    span {
+      top: 50%;
+      width: 70%;
+      height: 2px;
+      background-color: $white;
+      transition: all 0.3s ease;
+      position: absolute;
+      left: 50%;
+      @include transform;
+      @include transition;
+    }
+    &::after {
+      bottom: 22%;
+      width: 70%;
+      height: 2px;
+      background-color: $white;
+      transition: all 0.3s ease;
+      content: "";
+      position: absolute;
+      left: 50%;
+      @include transformX;
+    }
+    &.active {
+      &::before {
+        top: 50%;
+        -webkit-transform: translate(-50%, -50%) rotate(45deg);
+        transform: translate(-50%, -50%) rotate(45deg);
+      }
+      span {
+        opacity: 0;
+      }
+      &::after {
+        bottom: 50%;
+        -webkit-transform: translate(-50%, 50%) rotate(-45deg);
+        transform: translate(-50%, 50%) rotate(-45deg);
+      }
+    }
+  }
+}
